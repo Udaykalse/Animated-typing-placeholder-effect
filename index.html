@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Advanced Typing Placeholder Effect</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=DM+Sans:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome for icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <h1><i class="fas fa-keyboard"></i> Typing Placeholder Effect</h1>
+        <p class="subtitle">
+          A modern implementation of animated placeholder text with multiple
+          examples
+        </p>
+      </header>
+
+      <main class="main-content">
+        <div class="card">
+          <div class="card-header">
+            <h2><i class="fas fa-envelope"></i> Email Input</h2>
+            <div class="status-indicator">
+              <span class="status-dot active"></span>
+              <span class="status-text">Typing Effect Active</span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="email-id">
+              <i class="fas fa-at"></i> Email Address
+              <span class="input-hint">(Placeholder types automatically)</span>
+            </label>
+            <div class="input-wrapper">
+              <input type="email" id="email-id" autocomplete="off" />
+              <button
+                class="input-action"
+                id="reset-btn"
+                title="Reset typing effect"
+              >
+                <i class="fas fa-redo"></i>
+              </button>
+            </div>
+            <p class="input-info">
+              <i class="fas fa-info-circle"></i>
+              Watch the placeholder text type itself automatically
+            </p>
+          </div>
+
+          <div class="effect-controls">
+            <div class="control-group">
+              <label for="speed-control">
+                <i class="fas fa-tachometer-alt"></i> Typing Speed
+              </label>
+              <div class="slider-container">
+                <input
+                  type="range"
+                  id="speed-control"
+                  min="50"
+                  max="300"
+                  value="120"
+                />
+                <span id="speed-value">120ms</span>
+              </div>
+            </div>
+
+            <div class="control-group">
+              <label for="placeholder-select">
+                <i class="fas fa-font"></i> Placeholder Text
+              </label>
+              <select id="placeholder-select">
+                <option value="example@domain.com">example@domain.com</option>
+                <option value="your.name@example.org">
+                  your.name@example.org
+                </option>
+                <option value="contact@company.com">contact@company.com</option>
+                <option value="user1234@gmail.com">user1234@gmail.com</option>
+                <option value="hello@world.dev">hello@world.dev</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h2><i class="fas fa-code"></i> How It Works</h2>
+          </div>
+          <div class="explanation">
+            <p>
+              This effect uses JavaScript to simulate typing by progressively
+              adding characters to the input's placeholder attribute.
+            </p>
+            <div class="code-snippet">
+              <pre><code>function type() {
+                            placeholder += text.charAt(index);
+                            input.setAttribute("placeholder", placeholder);
+                            index++;
+                            if(index < text.length) {
+                                setTimeout(type, speed);
+                            }
+                        }</code></pre>
+            </div>
+            <div class="features">
+              <h3><i class="fas fa-star"></i> Upgraded Features:</h3>
+              <ul>
+                <li>
+                  <i class="fas fa-check-circle"></i> Adjustable typing speed
+                </li>
+                <li>
+                  <i class="fas fa-check-circle"></i> Multiple placeholder
+                  options
+                </li>
+                <li>
+                  <i class="fas fa-check-circle"></i> Visual typing indicator
+                </li>
+                <li><i class="fas fa-check-circle"></i> Reset functionality</li>
+                <li><i class="fas fa-check-circle"></i> Responsive design</li>
+                <li>
+                  <i class="fas fa-check-circle"></i> Enhanced visual feedback
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </main>
+
+      <footer class="footer">
+        <p>
+          Advanced Typing Placeholder Effect &copy;
+          <span id="current-year">2023</span>
+        </p>
+        <div class="footer-links">
+          <a href="#"><i class="fab fa-github"></i> GitHub</a>
+          <a href="#"><i class="fas fa-code"></i> View Source</a>
+        </div>
+      </footer>
+    </div>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+  </body>
+</html>
